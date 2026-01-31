@@ -16,3 +16,17 @@ code {
     margin-left: 60px;
     
 }
+
+#supportHero{
+  background-color: rgb(56,126,209);
+  color: white;
+}
+#supportHero a{
+  color: white;
+  text-decoration: none;
+}
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
